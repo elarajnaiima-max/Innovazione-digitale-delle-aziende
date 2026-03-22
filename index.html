@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progetto Innovazione Digitale</title>
+    <style>
+        body, html {
+            margin: 0; padding: 0; width: 100%; height: 100vh;
+            overflow: hidden; font-family: 'Segoe UI', sans-serif;
+            background-color: #000;
+        }
+        .page-wrapper {
+            position: relative; width: 100vw; height: 100vh;
+            display: flex; justify-content: center; align-items: center;
+        }
+        .main-bg-image {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            object-fit: cover; z-index: 1;
+        }
+        .content-overlay {
+            position: relative; z-index: 10; width: 92%; max-width: 980px;
+            padding: 20px 40px; background: rgba(255, 255, 255, 0.93);
+            backdrop-filter: blur(10px); border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4); border-top: 8px solid #007bff;
+            text-align: center; box-sizing: border-box; display: flex;
+            flex-direction: column; justify-content: space-between;
+        }
+        header h1 { color: #23076e; font-size: 1.8em; text-transform: uppercase; margin: 5px 0; }
+        .subtitle { font-size: 2.4em; font-weight: 900; color: #d9534f; margin-bottom: 10px; }
+        .intro-text { font-size: 1.05em; line-height: 1.4; color: #333; margin: 5px auto; max-width: 90%; }
+        .concept-box {
+            background-color: rgba(0, 123, 255, 0.08); padding: 10px 20px;
+            border-left: 5px solid #007bff; border-radius: 8px; margin: 10px auto;
+            text-align: left; width: 90%; font-size: 0.95em;
+        }
+        .qr-container { display: inline-block; padding: 12px; background: white; border: 3px solid #007bff; border-radius: 15px; }
+        .qr-code { width: 180px; height: auto; }
+        .student-list { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .name-emanuele { color: #673306; font-weight: bold; }
+        .name-nouhaila { color: #6d0868; font-weight: bold; }
+        .name-brigitti { color: #b30707; font-weight: bold; }
+        .name-naima { color: #2980b9; font-weight: bold; }
+
+        @media (max-width: 768px) {
+            .content-overlay { padding: 15px; width: 95%; }
+            .subtitle { font-size: 1.6em; }
+            .qr-code { width: 130px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <img src="innova.png" alt="Background" class="main-bg-image">
+
+        <div class="content-overlay">
+            <header>
+                <h1>Innovazione Digitale Nelle Aziende</h1>
+                <p class="subtitle">Test Finale</p>
+            </header>
+            
+            <main>
+                <div class="intro-text">
+                    <strong>Benvenuti nella presentazione del nostro progetto finale. In un mercato in continua evoluzione, l'innovazione non è più un'opzione, ma una necessità strategica.</strong>
+                </div>
+
+                <div class="concept-box">
+                    <strong>Il Concetto:</strong><br>
+                    Questo progetto esplora l'integrazione di tecnologie emergenti (AI e IoT) per ottimizzare i processi decisionali.
+                </div>
+
+                <section class="test-section">
+                    <p class="qr-text">Scansiona il QR Code per il <span>TEST ONLINE</span>:</p>
+                    <div class="qr-container">
+                        <img src="frame (1).png" alt="QR Code" class="qr-code">
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <p class="intro-footer">Progetto realizzato da:</p>
+                <div class="student-list">
+                    <span class="name-emanuele">Emanuele Vecchini</span>
+                    <span class="name-nouhaila">Naima El Araj</span>
+                    <span class="name-brigitti">Brigitti Ricce</span>
+                    <span class="name-naima">Nouhaila El Mouhammadi</span>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>
